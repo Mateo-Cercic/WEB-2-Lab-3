@@ -1,0 +1,24 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #222222;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+}
+
+main {
+    margin: auto;
+    padding: 10px;
+}
+
+canvas {
+    display: block;
+    box-sizing: content-box;
+    /*width: 1000px;*/
+    /*height: 600px;*/
+    background-color: #000000;
+    border: 5px solid #ffffff;
+}
